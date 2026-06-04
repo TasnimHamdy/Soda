@@ -1,0 +1,15 @@
+# Single service: FastAPI serves the API + the built React SPA.
+# Open http://localhost:8000/ after `docker compose up --build`.
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      CLASSIFIER_MODEL_PATH: /app/models/convnext_soda_a
+      DEVICE: cpu
+      CORS_ORIGINS: "*"
+    volumes:
+      # ConvNeXt classifier weights persist here on the host.
+      - ./models:/app/models
+    restart: unless-stopped

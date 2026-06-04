@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Trained / downloaded model artifacts (keep the folder, ignore the weights)
+models/*
+!models/README.md
+
+# Logs
+logs/
+
+# Local demo artifacts
+samples/
+frontend/dist/sample_*.png

@@ -1,0 +1,13 @@
+# --- API ---
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+
+# --- Imaging ---
+pillow>=10.0
+
+# --- ML (ConvNeXt classifier) ---
+# CPU torch is fine for inference. For CUDA, install the matching wheel from
+# https://pytorch.org instead of the line below.
+torch>=2.1
+transformers>=4.38
